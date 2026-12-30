@@ -1,21 +1,21 @@
 class AdanosCli < Formula
   desc "Comprehensive CLI for the Adanos Market Sentiment API"
   homepage "https://adanos.com"
-  version "1.36.2"
+  version "1.36.3"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.2/adanos-cli-1.36.2-darwin-arm64.tar.gz"
-      sha256 "aad1fdefb243f8666e96a9bb864ed9ef506cbe1c2762df4eca3536aec46a9d73"
+      url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.3/adanos-cli-1.36.3-darwin-arm64.tar.gz"
+      sha256 "f7eca95c58c2698b73229bb8d911b88b9881eab87fda29a4e078561f9e094b23"
     else
-      url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.2/adanos-cli-1.36.2-darwin-x86_64.tar.gz"
-      sha256 "ab2d9cbab73b9f9978c0047d970dfeda056eacab5036356c300dc668a81a7fee"
+      url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.3/adanos-cli-1.36.3-darwin-x86_64.tar.gz"
+      sha256 "9aa7c226fb32888911914398bd9393c706577902743f55a0dc26c91994e77aff"
     end
   end
 
   on_linux do
-    url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.2/adanos-cli-1.36.2-linux-x86_64.tar.gz"
-    sha256 "d15868f6fd8144637380dbc1e762e7da4f1052944642dc01516b6e003e79bf94"
+    url "https://github.com/adanos-software/adanos-cli/releases/download/v1.36.3/adanos-cli-1.36.3-linux-x86_64.tar.gz"
+    sha256 "b115ca513c260fbccb30d32c70ac9c0748d3a00f492bc09459678e2348e6eb1f"
   end
 
   def install
